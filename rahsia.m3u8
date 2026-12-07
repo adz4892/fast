@@ -1120,7 +1120,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/138/default_primary.mpd
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/tv1/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/tv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv2" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TV2_v1.png",TV2
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1133,7 +1133,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/tv1/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv-okey" group-title="MYTV MANA" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/146.png",TV Okey
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1146,7 +1146,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/tv2/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/tvokey/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/tvokey/playlist.m3u8
 
 #EXTINF:-1 tvg-id="astro149" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Al-Hijrah_v1.png",TV Alhijrah
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1159,7 +1159,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/tvokey/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tvs" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/TVS.png", TVS
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1185,7 +1185,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
+#https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="berita-rtm" group-title="MYTV MANA" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/123m.png",Berita RTM
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1198,7 +1198,7 @@ https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/beritartm/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/beritartm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="siara-tv" tvg-name="siaratv" group-title="MYTV MANA" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/SIARATV.png",Siara TV
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1211,7 +1211,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/beritartm/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="USIM TV" tvg-name="USIMtv" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/USIMTV.png", USIM TV
 #EXTGRP:MYTV MANA
@@ -1225,7 +1225,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/siaratv/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/usimtv/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/usimtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="bernama" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/BNC_v3.png",Bernama TV
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1238,7 +1238,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/usimtv/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tv-ikim" tvg-name="TV Ikim" tvg-country="MY" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/151.png", TV Ikim
 #EXTGRP:MYTV MANA
@@ -1252,7 +1252,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BORNEO TV" tvg-name="BorneoTV" tvg-country="MY" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/borneotv.png", Borneo TV
 #EXTGRP:MYTV MANA
@@ -1266,7 +1266,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/tvikim/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="selangor-tv" tvg-name="Selangor TV" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/189.png", Selangor TV
 #EXTGRP:MYTV MANA
@@ -1280,7 +1280,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rt-international" group-title="MYTV MANA" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/RT.png",RT
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1293,7 +1293,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/rti/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/rti/playlist.m3u8
 
 #EXTINF:-1 tvg-id="euronews" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/euronews.png" group-title="MYTV MANA",Euronews
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1306,7 +1306,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/rti/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/euronews/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/euronews/playlist.m3u8
 
 #EXTINF:-1 tvg-id="taiwanplus" group-title="MYTV MANA" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/taiwanplus.png",TaiwanPlus
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1319,7 +1319,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/euronews/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/xtaiwanplus/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/xtaiwanplus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="al-jazeera-english-hd" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AlJazeera_v1.png",Al-Jazeera English
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1332,7 +1332,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/xtaiwanplus/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/abr/aljazeeraenglishhd/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/abr/aljazeeraenglishhd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="cna" group-title="MYTV MANA" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Channel_News_Asia_v1.png",Channel News Asia
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1345,7 +1345,7 @@ https://cuwf8jayq1.tenbytecdn.com/abr/aljazeeraenglishhd/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/cna/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/cna/playlist.m3u8
 
 #EXTINF:-1 tvg-id="nhk-world" group-title="MYTV MANA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPOhkWJfkm-FcT4agmxooYSDpQbvXjMkbygX7ELFiIag&s=10",NHK World Japan
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1358,7 +1358,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/cna/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/nhkworld/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/nhkworld/playlist.m3u8
 
 #EXTINF:-1 tvg-id="free-movies" group-title="MYTV MANA" tvg-logo="https://aqfadtv.xyz/logos/FreeMovies.png",Free Movies
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1371,7 +1371,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/nhkworld/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8
 
 #EXTINF:-1 tvg-id="the-indonesia-channel" tvg-logo="https://www.theindonesiachannel.world/logotic.png" group-title="MYTV MANA",The Indonesia Channel
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1384,7 +1384,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/theindonesiachannel/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/theindonesiachannel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mysport" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/MYSPORTS.png" group-title="MYTV MANA",MYSPORTS
 #EXTVLCOPT:http-origin=https://mana2.my
@@ -1397,7 +1397,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/theindonesiachannel/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Arirang" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/191.png",Arirang TV
 #EXTGRP:MYTV MANA
@@ -1411,7 +1411,7 @@ https://cuwf8jayq1.tenbytecdn.com/live/mysport/playlist.m3u8
 #EXTVLCOPT:http-continuous=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 OPR/138.0.0.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-https://cuwf8jayq1.tenbytecdn.com/live/arirang/playlist.m3u8
+#https://cuwf8jayq1.tenbytecdn.com/live/arirang/playlist.m3u8
 
 ###############################################################Perfect TV################################################################
 #EXTINF:-1 group-title="Perfect TV" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQzO3wtv-TwuHwcy04taf7i5rfH3D9DII5GeN4x672A&s=10",
@@ -1547,121 +1547,121 @@ https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://linier-rcti.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
+#https://linier-rcti.rctiplus.id/rcti-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id@SD" tvg-logo="https://www.visionplus.id/images/repository/585/585-LOGO-m.png",TransTV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/transtv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/transtv/index.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" tvg-logo="https://www.visionplus.id/images/repository/586/586-LOGO-m.png",Trans7
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/trans7/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/trans7/index.m3u8
 
 #EXTINF:-1 tvg-id="RajawaliTV.id@SD" tvg-logo="https://www.visionplus.id/images/repository/588/588-LOGO-m.png",RTV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/rtv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/rtv/index.m3u8
 
 #EXTINF:-1 tvg-id="KidsTV.id" tvg-logo="https://www.visionplus.id/images/repository/623/623-LOGO-m.png",Kids TV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/kidstv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/kidstv/index.m3u8
 
 #EXTINF:-1 tvg-id="Moji.id@SD" tvg-logo="https://www.visionplus.id/images/repository/070/569070-LOGO-m.png",Moji
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/moji/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/moji/index.m3u8
 
 #EXTINF:-1 tvg-id="OKTV.id@SD" tvg-logo="https://www.visionplus.id/images/repository/534/172534-LOGO-m.png",Food Travel
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/foodtravel/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/foodtravel/index.m3u8
 
 #EXTINF:-1 tvg-id="Galaxy.id@SD" tvg-logo="https://www.visionplus.id/images/repository/617/617-LOGO-m.png",Galaxy
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/galaxy/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/galaxy/index.m3u8
 
 #EXTINF:-1 tvg-id="GalaxyPremium.id@SD" tvg-logo="https://www.visionplus.id/images/repository/616/616-LOGO-m.png",Galaxy Premium
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://www.visionplus.id/images/repository/114/345114-LOGO-m.png",Studio Universal
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/universal/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/universal/index.m3u8
 
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD" tvg-logo="https://www.visionplus.id/images/repository/677/677-LOGO-m.png",Al Quran Al Kareem
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/alquran/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/alquran/index.m3u8
 
 #EXTINF:-1 tvg-id="MuslimTV.id@SD" tvg-logo="https://www.visionplus.id/images/repository/664/664-LOGO-m.png",Muslim TV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/muslimtv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/muslimtv/index.m3u8
 
 #EXTINF:-1 tvg-id="MusicTV.id@SD" tvg-logo="https://www.visionplus.id/images/repository/667/667-LOGO-m.png",Music TV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/musictv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/musictv/index.m3u8
 
 #EXTINF:-1 tvg-id="DreamWorksChannelAsia.us@SD" tvg-logo="https://www.visionplus.id/images/repository/630/630-LOGO-m.png",DreamWorks
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/dreamworks/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/dreamworks/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJrAsia.sg@SD" tvg-logo="https://www.visionplus.id/images/repository/147/75147-LOGO-m.png",Nick Jr.
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/nickjr/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/nickjr/index.m3u8
 
 #EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-logo="https://www.visionplus.id/images/repository/626/626-LOGO-m.png",Zoo Moo
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/zoomoo/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/zoomoo/index.m3u8
 
 #EXTINF:-1 tvg-id="JakTV.id@SD" tvg-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/919.png",JakTV
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://proxy-v.rctiplus.id/live/web/jaktv/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/jaktv/index.m3u8
 
 #EXTINF:-1 tvg-id="GlobalTrekker.id" tvg-logo="https://www.visionplus.id/images/repository/649/649-LOGO-m.png",Globe Trekker
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/globetrekker/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/globetrekker/index.m3u8
 
 #EXTINF:-1 tvg-id="Thrill.hk@SD" tvg-logo="https://www.visionplus.id/images/repository/609/609-LOGO-m.png",Thrill
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/thrill/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/thrill/index.m3u8
 
 #EXTINF:-1 tvg-id="BuddyStar.id" tvg-logo="https://www.visionplus.id/images/repository/392/273392-LOGO-m.png",Buddy Stars
 #EXTGRP:RCTI+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/buddystars/index.m3u8
+#https://proxy-v.rctiplus.id/live/web/buddystars/index.m3u8
 
 **************************************************
 #EXTINF:-1 group-title="Indonesia" group-logo="https://raw.githubusercontent.com/adz4892/utlogo/refs/heads/main/idntv.png",
@@ -1707,7 +1707,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTINF:-1 tvg-id="Indosiar - [Channel 78].id" tvg-logo="https://www.visionplus.id/images/repository/066/569066-LOGO-m.png",Indosiar
 #EXTGRP:Indonesia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://bintangstreaming.my.id/000/vip.php/.mpd?id=205&type=dash
+#https://bintangstreaming.my.id/000/vip.php/.mpd?id=205&type=dash
 
 #EXTINF:-1 tvg-id="Indosiar - [Channel 78].id" tvg-logo="https://www.visionplus.id/images/repository/066/569066-LOGO-m.png",Indosiar
 #EXTGRP:Indonesia
@@ -1723,7 +1723,7 @@ https://vidsemar.pages.dev/terraluna3/205.mpd
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 #EXTVLCOPT:http-origin=http://www.vidio.com
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
+#https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
 #EXTINF:-1 tvg-logo="https://www.pontv.id/wp-content/uploads/2018/07/pontv-logo-new-2018.png" group-title="Indonesia",PONTV
 https://63b2dc7196c38.streamlock.net:1937/PONTV/_definst_/myStream/playlist.m3u8
