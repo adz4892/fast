@@ -5,6 +5,10 @@
 ++++++++++++++++++++++++++++++++ HOT CHANNEL ASTRO +++++++++++++++++++++++++++++++++++++++
 #EXTINF:-1 group-title="ASTRO" group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3SjoTfkkERw1Iv2cA3SJNZMT1_b9XqfaYMPRgxLUvmg&s", 
 
+#EXTINF:-1 tvg-id="AstroFirst" group-title="ASTRO" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFirst_2024.png",Astro First (njoi)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_12/dash.mpd
+
 #EXTINF:-1 tvg-id="astro193" group-title="ASTRO" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png",104 Astro Ria (HD1)
 #EXTVLCOPT:network-caching=12000
 #EXTVLCOPT:deinterlace=1
